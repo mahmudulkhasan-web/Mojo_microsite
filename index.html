@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mojo Bangladesh — Win a Trip to Kathmandu</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23E8001C'/><text x='50' y='78' font-size='72' font-family='Arial Black' font-weight='900' fill='white' text-anchor='middle'>M</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@400;600;700&family=Oswald:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero" id="top">
+    <div class="hero__bg"></div>
+    <div class="hero__overlay"></div>
+
+    <div class="hero__content">
+      <span class="pill">🏆 Mojo Bangladesh · Grand Contest 2025</span>
+      <h1 class="hero__title">
+        WIN A 
+        <em>DREAM</em> 
+        TRIP
+      </h1>
+      <p class="hero__sub">✈️ Dhaka &rarr; Kathmandu &rarr; Dhaka &nbsp;|&nbsp; All-inclusive for 2</p>
+      <a href="#enter" class="btn btn--hero">Enter the Contest &darr;</a>
+    </div>
+
+    <div class="hero__scroll">↓ scroll</div>
+  </section>
+
+  <!-- ═══ FORM ═══ -->
+  <section class="enter" id="enter">
+
+    <div class="enter__left">
+      <p class="label">How it works</p>
+      <h2 class="enter__heading">3 Easy<br/>Steps</h2>
+      <ol class="steps">
+        <li><span>🛒</span> Buy any Mojo from your local store</li>
+        <li><span>📸</span> Snap a photo with the store owner</li>
+        <li><span>🍀</span> Answer correctly &amp; get lucky!</li>
+      </ol>
+      <div class="prize-card">
+        <p class="prize-card__label">Grand Prize</p>
+        <p class="prize-card__value">Dhaka ✈ Kathmandu ✈ Dhaka</p>
+        <p class="prize-card__note">3 nights · Hotel · Flights · For 2</p>
+      </div>
+    </div>
+
+    <div class="enter__right">
+      <div class="form-card">
+        <div class="q-box">
+          <span class="q-box__tag">🎯 Contest Question</span>
+          <p class="q-box__text">Which is the largest mountain in the world?</p>
+        </div>
+
+        <div class="options" id="options">
+          <label class="opt">
+            <input type="radio" name="answer" value="pran" />
+            <span class="opt__dot"></span>
+            <span class="opt__label">K2</span>
+          </label>
+          <label class="opt">
+            <input type="radio" name="answer" value="akij" />
+            <span class="opt__dot"></span>
+            <span class="opt__label">Mount Everest</span>
+          </label>
+          <label class="opt">
+            <input type="radio" name="answer" value="square" />
+            <span class="opt__dot"></span>
+            <span class="opt__label">Mount Kilimanjaro</span>
+          </label>
+        </div>
+
+        <form id="contestForm" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" placeholder="e.g. Rafiqul Islam" required />
+            </div>
+            <div class="field">
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" placeholder="01XXXXXXXXX" required />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="store">Store Name</label>
+            <input type="text" id="store" placeholder="Shop where you bought Mojo" required />
+          </div>
+
+          <div class="upload-zone" id="uploadZone">
+            <input type="file" id="photoInput" accept="image/*" />
+            <div class="upload-zone__inner" id="uploadInner">
+              <span class="upload-zone__icon">📸</span>
+              <p>Upload photo with store owner</p>
+              <small>JPG or PNG · max 5 MB</small>
+            </div>
+            <img src="" alt="Preview" class="upload-zone__preview" id="photoPreview" />
+          </div>
+
+          <button type="submit" class="btn btn--submit">Submit My Entry 🚀</button>
+          <p class="fine-print">One entry per person &nbsp;·&nbsp; Closes 30 April 2025</p>
+        </form>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <p class="footer__brand">MOJO <span>BANGLADESH</span></p>
+    <p class="footer__copy">© Md. Mahmudul Hasan · All rights reserved.</p>
+  </footer>
+
+  <!-- ═══ SUCCESS MODAL ═══ -->
+  <div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true">
+    <div class="modal">
+      <div class="modal__icon">🎉</div>
+      <h2 class="modal__title">You're In!</h2>
+      <p class="modal__body">Entry received! The lucky winner will be announced on <strong>15 May 2025</strong>. Kathmandu might be calling your name!</p>
+      <button class="btn btn--submit" id="modalClose">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
